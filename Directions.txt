@@ -1,72 +1,25 @@
-ISTANBUL SKY RUN     v0.6.0
+ISTANBUL SKY RUN     v1.0 — Full 3D Edition
 Mr. Saymaz • Grades 5–8
 
-This folder is ready to serve as a static web game. The index.html file belongs at the root alongside the bank folder. For Vercel use Other, the project root, and no build command. For local use run python3 -m http.server 8080 from the extracted folder and open http://localhost:8080 in a browser. Opening index.html directly from disk can block the lessons and JavaScript modules.
+Static web game built on Three.js (no build step required). Keep index.html at the repository root alongside src/ and bank/.
+For Vercel: Framework Preset = Other, Root Directory = ./, Build Command = (none).
+For local testing: python3 -m http.server 8080 from this folder.
 
-Choose Kaya or Ada. Open Studio to rotate a runner, preview all 13 moves and try the six scarf stages. Use runner saves your choices. Closing the studio cancels changes. Scarf power is earned during each run.
+Structure
+- Every curriculum unit (44 units across Grades 5–8) contains three distinct 3D arenas unlocked in order:
+  1. Galata Terraces (Golden Morning) — unlocked in every unit.
+  2. Bosphorus Skyway (Crisp Sea Breeze) — unlocks upon completing Galata Terraces in that unit.
+  3. Twilight Citadel (Amber Sunset to Lantern-Lit Night) — unlocks upon completing Bosphorus Skyway in that unit.
+- Each arena spans 5 checkpointed sectors (~10–12 minutes of continuous 3D rooftop parkour with 15 physically embedded 3D language encounters).
+- Sector checkpoints save automatically so students can resume an arena mid-expedition.
+- A Teacher Preview toggle inside the ? (How to Play & Settings) dialog lets teachers unlock all 3 arenas for immediate demos.
 
-Choose a crest to change the scarf and flags. Choose Lesson for a grade and unit. The flag button selects a course and pace. All courses are replayable. The default lesson is Grade 8, Unit 7, Tourism. The first run starts at 24 m. Every incline and successful landing adds to the height of the route.
-
-Use A and D or the left and right arrow keys to switch lanes. Space or Up jumps. S or Down slides. A second jump is available with two lit segments. Use the touch buttons or swipe on a phone. Follow the line of gems. Jump red rails and gaps, slide under teal gates, and change lanes to dodge crates. After repeated misses the safety net helps you past an obstacle.
-
-Sky Adventures • Phase 4
-
-Open Practice moves to jump straight to one of twelve activities. Switch between Sky Adventures, Living Istanbul and Rooftop moves. Use Start run for a continuous climb. The four sky missions come first, followed by the city missions, other parkour moves and the lesson rooftops. Completing a full run rotates the opening order for your team, lesson, route and pace. Practice keeps your full-run records unchanged.
-
-Choose a lesson before starting. All four sky missions use vocabulary and conversations from that lesson. You can read at your own pace. A missed connection or letter gives you a hint, and only the first attempt counts. At the end you can review the answers you missed.
-
-Kite Routing
-Drag an English reel to its Turkish kite, or select a reel and tap its kite. The gold reel is already selected. Up and Down change the selection. Use 1, 2 or 3 to connect, or use Left and Right then Space. Two pairs leave just one possible connection, which closes automatically without a free point. Each kite pulls you six metres higher.
-
-Slingshot Spelling
-Read the Turkish clue. Complete the English word from left to right, starting at the green outline. Pull your letter down and release, tap it, or use keys 1 to 3. Each correct shot builds another section of your bridge. When the word is complete, the runner sprints across.
-
-Broken Elevator
-Drag between a question and its answer, or tap the two ends. Use the same keyboard controls as for Kite Routing. The last pair closes automatically and the working elevator takes you 21 metres up to the next roof.
-
-Wordstorm
-Spell the English word for the Turkish clue. Steer through one letter at a time. Use Left or Right and Space, swipe sideways then up, or tap a letter directly. You can also use keys 1 to 3. Each letter advances the runner. The completed word summons a tornado that finishes the 35-metre climb.
-
-Living Istanbul • Phase 3
-
-City missions use shared English for everyday situations. Grades 7–8, Summit Sprint and Challenge use longer orders, harder time expressions and three-part directions. Grades 5–6 on the other relaxed routes use shorter requests and two-part directions. Unit-specific reading, listening, vocabulary and grammar still come from the 44 lessons in the expanded language bank.
-
-Istanbul Photo Hunt
-Read the description. Tap a landmark, boat or balloon in the camera, or drag across the picture to aim. Use the shutter to take the picture. The right photo opens a paraglider ride to a higher roof. You can also use arrow keys and Space. The camera is inside the game and never accesses a device camera.
-
-Grand Bazaar Shopping Rush
-Listen for the quantities. Tap a fruit or drag it into the basket. Take more than one by tapping again. Tap a packed fruit to put it back. Deliver once the quantities are right. The fruit can go in any slot. If a quantity is wrong, remove the fruit marked in red and try again. On a keyboard, use 1 to 6 across the two rows, Backspace and Space.
-
-Galata Clock Tower
-Drag the red hour hand or the blue minute hand. You can also choose Hour or Minutes and tap a number. The minute hand moves in five-minute steps. For a quarter to eight, set the hour to seven and minutes to 45. Tap Check, then jump up the clock hands and onto the roof. On a keyboard use Up for hours and Down for minutes, Left or Right to rotate, then Space to check and jump.
-
-Radio Runner
-Listen to the entire call, start running, then perform each move once. Swipe, tap a direction, or use the normal run keys. A left or right move changes lanes. Up jumps and down slides. The runner waits at a checkpoint until you act. Each direction is marked once and the same step is retried after a miss.
-
-Use Listen or R to repeat a message, and Words or C for captions. If sound is off or playback fails, captions appear automatically. The 36 city recordings are bundled with the game.
-
-Rooftop moves • Phase 2
-
-Grappling Hook
-Drag from the runner to a hook, tap a sentence ending or press its number. Tap again or press Space when the dot enters green to earn three extra gems. If you miss, the second swing carries you across. Release timing does not change your English score.
-
-Sentence Express
-Read the Turkish prompt. Drag the English carriages onto the upper rail from left to right. You can also tap a car or press its number to attach it. Tap a placed car to remove it, or press Backspace to undo. A correct sentence brings the train into the gap. On a retry, the correct beginning stays coupled.
-
-Grammar Smash
-Tap the mistaken word or phrase. Drag the replacement into the opening or tap it. You can also use the number keys for both actions. Repairing the sentence opens the wall.
-
-Magnetic Scarf
-Read the category and tap Start the cargo run, or press Space. As each bar fills, hold the screen or Space to catch a match. Release for words outside the category. Each correct catch extends the scarf during this section and adds to your next speed boost. Relaxed pace gives you more time.
-
-Other rooftop challenges
-
-At each ledge the game waits for you to read. Drag from your runner to an object and let go, tap it directly, press its number, or aim with Left and Right and press Space to jump. A dotted line shows where you are aiming. For listening, tap Listen to play the sound again or Show word to read it. A wrong jump springs you back to the same ledge and highlights the way forward. Only the first try counts towards accuracy. When one balcony remains, the last jump completes the sentence and earns a bonus without changing accuracy.
-
-On Galata Rooftops, jump onto a tram, listen for a ferry, climb balconies in sentence order, repair a bridge and spell words on balloons. Bosphorus Express adds parcel deliveries at the Grand Bazaar, sentence endings on cable cars and replies for tram passengers. Summit Sprint adds lantern clues, gears that repair a sentence and raise a clock lift, and letters delivered to the right postbox.
-
-Correct first attempts charge the scarf. At five lit segments, press Shift or tap Sky Rush for up to eight seconds of flight until the next ledge. Press P or Escape to pause.
-
-The results show first-attempt accuracy separately from parkour retries. Review missed answers for extra gems. Personal bests and settings are stored in this browser by team, lesson, route and pace. This build contains no roster and does not send results or Ulti points to Google Sheets.
-
-The game can use either WebGL or a lightweight Canvas renderer. On slower devices it reduces resolution and may switch to the lightweight renderer during play. A switch preserves the current course, height and score.
+Controls
+- A / D or Left / Right Arrow (or swipe): Switch lanes and steer through 3D language portals, sky-bridges, breach walls, and wind-rings.
+- 1 / 2 / 3: Snap directly into the Left / Center / Right 3D lane.
+- Space / W / Up Arrow: Jump (double-jump spin at Scarf Charge >= 2), or HOLD inside Magnetic Scarf Stream corridors to pull matching category crystals.
+- S / Down Arrow: Slide under overhead teal gates or fast-drop.
+- Shift: Trigger Sky Rush when Scarf Charge reaches 5/5.
+- R: Replay spoken vocabulary audio.
+- C: Toggle text captions during Acoustic Beacon listening encounters.
+- P / Escape: Pause run.

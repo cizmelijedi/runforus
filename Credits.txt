@@ -1,0 +1,6 @@
+Istanbul Sky Run v0.6.0 • Mr. Saymaz
+Language exercises and existing vocabulary recordings from the supplied expanded language data bank.
+Existing vocabulary voice · Kokoro-82M v1.0 · af_heart (Apache-2.0).
+Living Istanbul · 36 original spoken instructions produced with Sound.
+Three.js, Nunito, Lilita One from the provided solMaxima project. Licence notices are included.
+Original illustrations and instrumental music made for this game.

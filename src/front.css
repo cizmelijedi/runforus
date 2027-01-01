@@ -1,0 +1,137 @@
+body.showing #ui,body.awards #ui,body.roundSummary #ui{display:none}
+#front,#finale{position:fixed;inset:0;z-index:5;font-family:"Trebuchet MS",system-ui,sans-serif;color:#fff9e8;--paper:#fff9e8;--deep:#102d45;--aqua:#45dfc4;--sun:#ffcd3e;overflow:hidden}
+#front button,#shade button{cursor:pointer;transition:transform .115s,filter .1s}
+#front button:active{transform:scale(.96)}
+#front button:focus-visible{outline:3px solid white;outline-offset:4px}
+#front button svg,.medallion svg,#front article svg,.prize svg{stroke:currentColor}
+#front svg{width:25px;height:25px}
+#front svg.ppLogo{width:100%;height:auto;fill:inherit;stroke:none;display:block;transform:rotate(-4deg);filter:drop-shadow(0 7px 0 #00173542)}
+#front svg.ppLogo path{stroke-linejoin:round}
+#front.home,#front.practiceMenu{background:linear-gradient(95deg,#061d39ed 0%,#08334dcc 26%,#0a335c76 41%,#041c3600 58%),linear-gradient(0deg,#0419316b,transparent 29%)}
+#front .deck{position:absolute;left:6%;top:48.5%;width:min(39vw,76dvh,545px);transform:translateY(-50%);display:flex;align-items:center;flex-direction:column;gap:min(4dvh,33px)}
+.mainKeys{width:81%;display:flex;flex-direction:column;gap:clamp(10px,2.5dvh,23px);align-items:center}
+#front .go{width:100%;background:linear-gradient(#ffdf56,#ffba25);border:3px solid #fff0a6;color:var(--deep);font-size:clamp(21px,3.9dvh,35px);font-weight:1000;letter-spacing:-.7px;line-height:1.13;padding:.45em .6em;border-radius:22px;gap:.48em;box-shadow:0 5px #d47414,0 9px #11253d,0 14px 15px #0619293d}
+#front .go svg{width:1em;height:1em;fill:currentColor}
+#front .go:disabled{cursor:default;background:#c7dce3;color:#426079;border-color:#e9f8fa;box-shadow:0 4px #72949f}
+#front .pair{display:grid;grid-template-columns:1fr 1fr;gap:11px;width:100%}
+#front .tile{background:#fff9e8;line-height:1.1;padding:.65em .8em;text-align:left;gap:.65em;border-radius:17px;font-weight:950;font-size:clamp(14px,2.4dvh,21px);color:var(--deep);box-shadow:0 4px #d2aa74,0 7px #13253d}
+#front .tile svg{color:#00897c;width:1.39em;height:1.39em}
+#front #myBadges svg{color:#db6713}
+#front .tile small{display:block;margin-top:4px;font-size:.73em;color:#436174;letter-spacing:.05em}
+#front .pill,#front .roundTool{color:var(--paper);background:#0e2c45ee;border:2px solid #ffffff68;font-weight:850;box-shadow:0 3px #04152860;border-radius:32px;gap:8px;padding:9px 17px;white-space:nowrap}
+#front .pill svg{width:21px;height:21px;color:var(--sun)}
+#front #topControls,#front #back,#front #skip{position:absolute;top:var(--top);z-index:5}
+#front #topControls,#front #skip{right:var(--side)}
+#front #topControls{display:flex;gap:10px}
+#front .roundTool{width:48px;height:48px;padding:0}
+#front #back{left:var(--side)}
+#front .practiceKey{font-size:clamp(13px,2.08dvh,18px)}
+#front .matte{position:absolute;inset:0;border-top:5dvh solid #0a1929;border-bottom:5dvh solid #0a1929;box-shadow:inset 0 0 55px #1d192550}
+#storyCaption{position:absolute;bottom:8%;left:50%;transform:translateX(-50%);white-space:nowrap;text-align:center;font-weight:900;font-size:clamp(14px,min(4.1vw,3.8dvh),29px);border:2px solid #ffffff80;border-radius:22px;padding:.42em .86em;color:#fff7d9;background:#09253ee8}
+.modePanel{position:absolute;top:52%;left:6%;transform:translateY(-50%);width:min(405px,42vw);display:grid;gap:16px}
+#front h1{font-weight:1000;margin:0;line-height:1.08;letter-spacing:-.038em;font-size:clamp(30px,5.5dvh,51px)}
+#front .modePanel .tile{justify-content:start}
+#front .modePanel .tile small{font-weight:650;letter-spacing:0}
+#front .modePanel .tile svg:last-child{margin-left:auto;width:19px}
+#front .lockerTurn{position:absolute;width:51%;height:80%;top:11%;cursor:grab}
+#front .lockerTurn:active{cursor:grabbing}
+.lockerBox{position:absolute;top:50%;right:6.5%;transform:translateY(-50%);display:grid;gap:min(1.85dvh,18px);width:min(40%,62dvh,492px)}
+#front .collectionLine,.badgeHeading{display:flex;justify-content:space-between;align-items:center;gap:15px}
+#front .collectionLine{font-size:clamp(12px,2dvh,17px);letter-spacing:2px;text-transform:uppercase;font-weight:1000;color:#72ffe2}
+#front .collectionLine b,.badgeHeading b{border-radius:21px;padding:6px 12px;background:#ffffff1d;font-weight:950;color:var(--sun);letter-spacing:.03em}
+.kind{margin:0;color:#d3eff2;font-size:clamp(14px,2.5dvh,23px);font-weight:650}
+.rack{display:grid;grid-template-columns:repeat(3,1fr);gap:min(1.5dvh,13px);padding:5px 0}
+#front .rack button{position:relative;background:#fff6de;padding:0;box-shadow:0 4px #01152559;border:3px solid #fffbf0;border-radius:17px;height:min(14dvh,9.3vw,120px)}
+#front .rack button[aria-pressed="true"]{border-color:var(--sun);box-shadow:0 0 0 3px #ffb816,0 7px #08232d}
+#front .rack img{height:100%;max-width:100%;object-fit:contain;border-radius:14px}
+#front .rack i{display:grid;place-items:center;position:absolute;bottom:3px;right:3px;width:23px;height:23px;background:#0c9c85;border-radius:50%;color:white}
+#front .rack i.locked{background:#183954}
+#front .rack i.newFlag{width:auto;border-radius:13px;font-size:11px;padding:2px 7px;font-style:normal}
+#front .rack svg{width:15px;height:15px}
+.condition{font-weight:850;display:flex;align-items:center;gap:10px;font-size:clamp(13px,2.23dvh,19px);color:white;min-height:26px}
+.condition svg{color:var(--sun)}
+#front .lockerBox .go{font-size:clamp(17px,3dvh,25px)}
+.private{font-size:clamp(11px,1.95dvh,14px);color:#c4e2ed;text-align:center;font-weight:650;margin-top:6px}
+#front.badgeMenu{background:radial-gradient(ellipse at top,#145372,#0d233c 85%);overflow:auto;touch-action:pan-y}
+#front.badgeMenu *{touch-action:pan-y}
+.medalsPanel{max-width:1070px;width:94%;margin:0 auto;padding:calc(var(--top) + 68px) 0 calc(var(--bottom) + 18px)}
+#front .badgeHeading{margin-bottom:21px}
+#front .badgeHeading h1{font-size:clamp(32px,5dvh,43px)}
+.medals{display:grid;gap:14px;grid-template-columns:repeat(3,1fr);margin-bottom:23px}
+.medals article{position:relative;background:#ffffff0d;border:1px solid #ffffff45;border-radius:18px;display:flex;gap:11px;align-items:center;padding:19px 14px;min-height:95px}
+.medals article.got{background:#fff9e7;color:#133453;box-shadow:0 4px #c89659}
+.medals h2{font-size:16px;letter-spacing:-.024em;margin:0 21px 0 0;line-height:1.08}
+.medals p{color:inherit;margin:5px 0 0;font-size:13px;font-weight:600;opacity:.9}
+#front .medals button{background:none;padding:5px 0 0;color:#7ff8e0;font-size:13px;border-radius:5px}
+#front .medals .got button{color:#087466}
+#front .medals button svg,.medals article b svg{width:15px;height:15px}
+.medals article b{position:absolute;right:11px;top:10px;font-size:12px;color:#bbd3dc}
+#front article.got b svg{width:17px;height:17px;color:#008673}
+.medallion{flex:none;display:grid;place-items:center;width:55px;height:55px;border-radius:50%;color:#c1d7e1;background:#243c54;border:3px solid #6f92ac;box-shadow:0 3px #10263b,inset 0 0 0 3px #35546d}
+.got .medallion{background:linear-gradient(#ffe485,#ffbb35);border-color:#ffc33e;color:#864304;box-shadow:0 4px #be721c,inset 0 0 0 3px #fff1b4}
+#finale{pointer-events:none;display:flex;align-items:center;justify-content:center;flex-direction:column;top:3%;bottom:auto;height:26%;text-align:center}
+#finale strong{color:#ffd34a;font-size:clamp(23px,6vw,72px);font-weight:1000;text-shadow:0 .063em #b65414,0 .13em #062340;transform:rotate(-3deg);letter-spacing:-.04em}
+#finale small{font-weight:900;letter-spacing:2.5px;text-transform:uppercase;font-size:clamp(11px,1.8vw,21px);color:#fffde9}
+#finale .shower{font-size:clamp(15px,2.4vw,29px);position:fixed;bottom:5%;left:0;width:100%;font-weight:900;color:#fffceb;text-shadow:0 2px 2px #173553}
+#shade .awardsLine{display:grid;gap:5px}
+#shade .prize{display:flex;align-items:center;gap:8px;color:#15514d;padding:7px 10px;background:#dbf1d9;border-radius:14px;font-size:14px;font-weight:900}
+#shade .prize img{height:39px;width:39px;border-radius:9px}
+#shade .prize svg{color:#af5a0a;width:22px}
+#shade .prize small{display:block;font-weight:700;margin-top:1px}
+#shade .homeLink{width:100%;background:#183955;color:white;font-size:15px;padding:13px}
+#shade .homeLink svg{width:21px;height:21px}
+#shade .prize:not(:disabled){cursor:pointer}
+@media(max-width:875px){.medals{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:590px){.medals{grid-template-columns:1fr;gap:10px}.medals article{padding:12px;min-height:82px}}
+@media(max-height:520px) and (orientation:landscape){
+ #front .deck{left:5.3%;width:min(41vw,74dvh);gap:3dvh;top:48%}
+ #front .mainKeys{gap:3.45dvh;width:92%}
+ #front .pair{gap:8px}
+ #front .go{font-size:clamp(17px,5.4dvh,23px);padding:.33em .52em;border-radius:15px;border-width:2px;box-shadow:0 3px #d47414,0 6px #11253d}
+ #front .tile{font-size:clamp(12px,3.52dvh,15px);padding:6px 8px;border-radius:11px;gap:7px;box-shadow:0 3px #d2aa74}
+ #front .tile small{margin-top:2px}
+ #front .practiceKey,#front .pill{padding:5px 12px;font-size:12px;gap:6px}
+ #front .roundTool{width:39px;height:39px}
+ #front .roundTool svg{width:22px;height:22px}
+ .lockerBox{gap:1.4dvh;width:44%;right:4%}
+ .rack{gap:2.3dvh}
+ #front .rack button{height:15.6dvh;border-radius:11px}
+ #front h1{font-size:7dvh}
+ .kind{font-size:12px}
+ #front .collectionLine{font-size:11px}
+ #front .collectionLine b{padding:3px 9px}
+ .condition{font-size:12px;min-height:21px;gap:7px}
+ .condition svg{width:18px!important;height:18px!important}
+ #front .lockerBox .go{font-size:15px}
+ .private{margin-top:4px}
+ .modePanel{gap:11px;top:54%}
+ #front .modePanel .tile{padding:9px 13px}
+ #front .modePanel .tile small{font-size:11px}
+}
+@media(max-aspect-ratio:10/11){
+ #front.home{background:linear-gradient(#091c38ac,transparent 33%,transparent 59%,#0a2239de 83%,#051935)}
+ #front .deck{inset:0;width:100%;height:100%;transform:none;justify-content:space-between;padding:calc(var(--top) + 12px) 0 calc(var(--bottom) + 11px);gap:0}
+ #front svg.ppLogo{width:min(70vw,37dvh)}
+ #front .mainKeys{width:min(83vw,390px);gap:1.85dvh}
+ #front .pair{gap:13px}
+ #front .tile{font-size:clamp(13px,2dvh,18px);padding:.56em .6em}
+ #front .go{font-size:clamp(21px,3.3dvh,29px);padding:.41em}
+ #front .practiceKey{font-size:14px;padding:6px 13px}
+ #front .roundTool{height:39px;width:39px;padding:7px}
+ #front #topControls{flex-direction:column;gap:6px}
+ #front .lockerTurn{top:7%;height:39%;width:100%}
+ .lockerBox{top:auto;bottom:calc(var(--bottom) + 4px);width:min(89vw,55dvh);right:50%;transform:translateX(50%);gap:1dvh}
+ #front .lockerBox h1{font-size:clamp(23px,4.1dvh,37px)}
+ .rack{gap:min(2.5vw,13px)}
+ #front .rack button{height:9.4dvh}
+ #front .collectionLine{font-size:13px}
+ .kind,.condition{font-size:14px}
+ #front .lockerBox .go{font-size:clamp(17px,2.7dvh,23px)}
+ #front.practiceMenu{background:#041e389c}
+ .modePanel{width:87%;left:6.5%;top:53%;gap:17px}
+ #front .modePanel .tile{padding:20px 15px;font-size:17px}
+ #front .modePanel .tile small{font-size:14px}
+ #finale{top:22%}
+ #finale strong{font-size:10vw}
+ #finale .shower{bottom:26%}
+}
